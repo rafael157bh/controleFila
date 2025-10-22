@@ -1,16 +1,15 @@
-
-//Classe que representa o cliente do banco
-public class Cliente {
-    private String nome;
+public class Cliente { // ← CLASSE Cliente
+    private String nome; // ← ATRIBUTO
     private int senha;
     private int guiche;
     private String atendente;
 
-    public Cliente(String nome, int senha) {
+    public Cliente(String nome, int senha) { // ← MÉTODO CONSTRUTOR
         this.nome = nome;
         this.senha = senha;
     }
 
+    // MÉTODOS SETTERS
     public void setGuiche(int guiche) {
         this.guiche = guiche;
     }
@@ -19,6 +18,7 @@ public class Cliente {
         this.atendente = atendente;
     }
 
+    // MÉTODOS GETTERS
     public int getGuiche() {
         return guiche;
     }
@@ -35,6 +35,7 @@ public class Cliente {
         return senha;
     }
 
+    // MÉTODO toString para exibir o cliente
     @Override
     public String toString() {
         String info = nome + " (Senha: " + senha + ")";
@@ -44,4 +45,3 @@ public class Cliente {
         return info;
     }
 }
-
